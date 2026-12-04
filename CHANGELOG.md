@@ -1,3 +1,8 @@
+## 0.1.4
+
+- The pubspec declares the supported platforms (Linux and macOS), so pub.dev no longer lists Android, iOS,
+  Windows and web. Same native library as 0.1.3; no change to the build hook.
+
 ## 0.1.3
 
 - Bundles the native library of `slingshot_postgres` 0.1.14 (ABI 2.8: several Extended statements in one
