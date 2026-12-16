@@ -3,7 +3,7 @@ description: >
   Opt-in build hook that bundles the pre-built slingshot_postgres native
   library, so `dart build cli` ships it with the executable. Disables
   `dart compile exe` for the app.
-version: 0.1.4
+version: 0.2.0
 
 repository: https://github.com/tganzerli/slingshot_postgres_assets
 topics:
@@ -26,5 +26,5 @@ dependencies:
 
 dev_dependencies:
   lints: ^4.0.0
-  slingshot_postgres: ^0.1.9
+  slingshot_postgres: ^0.2.0
   test: ^1.25.0

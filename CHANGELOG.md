@@ -1,3 +1,8 @@
+## 0.2.0
+
+- Ships the native library of `slingshot_postgres` 0.2.0 (ABI 2.9). The dev dependency on `slingshot_postgres`
+  moves to `^0.2.0`; no change to the build hook.
+
 ## 0.1.4
 
 - The pubspec declares the supported platforms (Linux and macOS), so pub.dev no longer lists Android, iOS,
