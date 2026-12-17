@@ -1,3 +1,7 @@
+## 0.2.1
+
+- Ships the native library of `slingshot_postgres` 0.2.1 (ABI 2.10). No change to the build hook.
+
 ## 0.2.0
 
 - Ships the native library of `slingshot_postgres` 0.2.0 (ABI 2.9). The dev dependency on `slingshot_postgres`
