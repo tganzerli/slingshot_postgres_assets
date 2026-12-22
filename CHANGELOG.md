@@ -1,3 +1,11 @@
+## 0.2.3
+
+**Upgrade together with `slingshot_postgres` 0.2.3.** Upgrading only the driver leaves the older library in the bundle,
+possibly with no warning.
+
+- Ships the native library of `slingshot_postgres` 0.2.3 (ABI 2.10), which fixes a process abort on Linux.
+- No library for macOS on Intel any more, as in the driver: on that target the hook adds no asset.
+
 ## 0.2.1
 
 - Ships the native library of `slingshot_postgres` 0.2.1 (ABI 2.10). No change to the build hook.

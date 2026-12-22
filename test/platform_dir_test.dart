@@ -11,14 +11,14 @@ final Uri _packageRoot = Isolate.resolvePackageUriSync(
 )!.resolve('../');
 
 void main() {
-  test('maps the four supported targets to their native/ directory', () {
+  test('maps the three supported targets to their native/ directory', () {
     expect(platformDir(OS.macOS, Architecture.arm64), 'macos-arm64');
-    expect(platformDir(OS.macOS, Architecture.x64), 'macos-x64');
     expect(platformDir(OS.linux, Architecture.arm64), 'linux-arm64');
     expect(platformDir(OS.linux, Architecture.x64), 'linux-x64');
   });
 
   test('has no directory for other targets', () {
+    expect(platformDir(OS.macOS, Architecture.x64), isNull);
     expect(platformDir(OS.windows, Architecture.x64), isNull);
     expect(platformDir(OS.android, Architecture.arm64), isNull);
     expect(platformDir(OS.iOS, Architecture.arm64), isNull);
