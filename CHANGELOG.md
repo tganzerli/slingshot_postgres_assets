@@ -1,3 +1,11 @@
+## 0.2.4
+
+**Upgrade together with `slingshot_postgres` 0.2.4.** Upgrading only the driver leaves the older library in the bundle,
+possibly with no warning.
+
+- Ships the native library of `slingshot_postgres` 0.2.4 (ABI 2.10): with several hosts, a reconnect gets past one that
+  stopped answering, with the exceptions listed in that package's changelog. No change to the build hook.
+
 ## 0.2.3
 
 **Upgrade together with `slingshot_postgres` 0.2.3.** Upgrading only the driver leaves the older library in the bundle,
