@@ -1,10 +1,8 @@
 /// An app that ships with `dart build cli` and this companion.
 ///
-/// In the app's `pubspec.yaml`:
+/// In the app's directory:
 ///
-///     dependencies:
-///       slingshot_postgres: ^0.1.9
-///       slingshot_postgres_assets: ^0.1.0
+///     dart pub add slingshot_postgres slingshot_postgres_assets
 ///
 /// Put this file in the app's `bin/`, then build and run (Postgres up at
 /// localhost:5432, or `PG_CONNINFO` set):

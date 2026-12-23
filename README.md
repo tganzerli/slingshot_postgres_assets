@@ -13,8 +13,17 @@ dart build cli -o out
 There is nothing to import. The hook registers `native/<os>-<arch>/libnative_db.*` as a code asset, and the
 `slingshot` library resolver looks in `bundle/lib/` right after the executable's own directory.
 
-Upgrade it together with `slingshot_postgres`: the bundle carries the library of this package's version, and nothing
-warns when the driver is newer but the native ABI is the same.
+From the release after 0.2.4 on, this package accepts `slingshot_postgres` only up to the version whose library it
+carries. Upgrade both at once, and raise their lower bounds:
+
+```bash
+dart pub upgrade --tighten slingshot_postgres slingshot_postgres_assets
+```
+
+Then check in `pubspec.yaml` that the lower bound of `slingshot_postgres_assets` is above 0.2.4. Releases up to 0.2.4
+have no such limit: while the app still allows one of them, asking for a driver newer than the library of the latest
+companion makes the solver pick that old release, which runs on its older library, possibly with no warning. With the
+bound above 0.2.4, the solver reports the conflict instead.
 
 ## When not to add it
 

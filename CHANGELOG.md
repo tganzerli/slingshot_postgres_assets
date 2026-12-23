@@ -1,3 +1,10 @@
+## 0.2.4+1
+
+- Depends on `slingshot_postgres`, only up to the version whose library this package carries. Keep the lower bound of
+  this package above 0.2.4 in the app: releases up to 0.2.4 have no such limit, and the solver can go back to one when
+  the app asks for a newer driver.
+- Same native library as 0.2.4; no change to the build hook.
+
 ## 0.2.4
 
 **Upgrade together with `slingshot_postgres` 0.2.4.** Upgrading only the driver leaves the older library in the bundle,
