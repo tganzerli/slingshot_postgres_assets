@@ -1,3 +1,10 @@
+## 0.2.5
+
+**Upgrade together with `slingshot_postgres` 0.2.5**, which refuses input that used to reach the server cut at a NUL
+character; see that package's changelog.
+
+- Accepts `slingshot_postgres` up to 0.2.5. Same native library as 0.2.4; no change to the build hook.
+
 ## 0.2.4+1
 
 - Depends on `slingshot_postgres`, only up to the version whose library this package carries. Keep the lower bound of
