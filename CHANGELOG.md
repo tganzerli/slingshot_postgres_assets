@@ -1,3 +1,13 @@
+## 0.2.6
+
+**Upgrade together with `slingshot_postgres` 0.2.6.** Upgrading only the driver leaves the older library in the bundle,
+possibly with no warning.
+
+- Ships the native library of `slingshot_postgres` 0.2.6 (ABI 2.10), which replaces a connection that libpq left in
+  pipeline mode after failing to queue a statement. No change to the build hook.
+- The driver also changes behaviour: `Param.timestamp` now stores a local `DateTime`'s own fields. See that package's
+  changelog before upgrading.
+
 ## 0.2.5
 
 **Upgrade together with `slingshot_postgres` 0.2.5**, which refuses input that used to reach the server cut at a NUL
