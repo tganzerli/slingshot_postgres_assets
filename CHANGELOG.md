@@ -1,3 +1,10 @@
+## 0.2.7
+
+**Upgrade together with `slingshot_postgres` 0.2.7**, which fills `ConnectionLostException.reconnected`; see that
+package's changelog.
+
+- Accepts `slingshot_postgres` up to 0.2.7. Same native library as 0.2.6; no change to the build hook.
+
 ## 0.2.6
 
 **Upgrade together with `slingshot_postgres` 0.2.6.** Upgrading only the driver leaves the older library in the bundle,
