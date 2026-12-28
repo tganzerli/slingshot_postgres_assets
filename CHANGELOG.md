@@ -1,3 +1,13 @@
+## 0.2.8
+
+**Upgrade together with `slingshot_postgres` 0.2.8.** The fixes are in the library this package carries: the companion
+0.2.7 accepts no driver newer than 0.2.7, so an app that keeps it does not get them.
+
+- Ships the native library of `slingshot_postgres` 0.2.8 (ABI 2.10): a statement that libpq fails to send no longer
+  gets part of a batch committed or leaks into the next statement, and the cancel and `ROLLBACK` sent to a server that
+  stopped answering are now bounded (a query with no timeout still waits). No change to the build hook.
+- The driver also changes behaviour: see that package's changelog before upgrading.
+
 ## 0.2.7
 
 **Upgrade together with `slingshot_postgres` 0.2.7**, which fills `ConnectionLostException.reconnected`; see that
