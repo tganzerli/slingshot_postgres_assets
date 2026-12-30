@@ -1,3 +1,16 @@
+## 0.3.0
+
+**Upgrade together with `slingshot_postgres` 0.3.0.** A `^0.2.x` constraint does not reach it: change both to
+`^0.3.0`.
+
+- Ships the native library of `slingshot_postgres` 0.3.0 (ABI 2.12). It fixes a statement cache that, behind a pooler
+  in transaction mode without prepared statement support, could return the result of another client's statement; it
+  also reports the affected row count and the violated constraint. No change to the build hook.
+- With `statementCacheSize` on, the library no longer kills the process on a libpq older than 17. libpq 14 is the oldest
+  one supported.
+- Accepts `slingshot_postgres` 0.3.0 only.
+- The driver has breaking changes: see that package's changelog before upgrading.
+
 ## 0.2.8
 
 **Upgrade together with `slingshot_postgres` 0.2.8.** The fixes are in the library this package carries: the companion

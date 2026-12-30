@@ -42,7 +42,8 @@ macOS on arm64, and Linux on arm64 and x64: the same matrix as the driver's pre-
 hook adds no asset and the build goes on. For macOS on Intel, build the library from the driver's source; iOS, Android
 and Windows are not supported by the driver.
 
-The library links dynamically against libpq, so the machine that runs the app still needs libpq installed.
+The library links dynamically against libpq, so the machine that runs the app still needs libpq installed, version 14 or
+later.
 
 ## Requirements
 
